@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cozy Book Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #f4d7c3;
+      padding: 1rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    nav {
+      margin-top: 0.5rem;
+    }
+    nav a {
+      margin: 0 0.5rem;
+      text-decoration: none;
+      color: #5d4037;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1500&q=80') center/cover;
+      color: white;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin: 0 0 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .product {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .product h3 {
+      margin-top: 0;
+    }
+    .product a {
+      display: inline-block;
+      margin-top: 1rem;
+      background: #ffb300;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    footer {
+      background: #f4d7c3;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Cozy Book Store</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Books</a>
+      <a href="#about">About</a>
+      <a href="https://www.tiktok.com/@yourhandle" target="_blank">TikTok</a>
+      <a href="https://www.instagram.com/yourhandle" target="_blank">Instagram</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Discover Digital Books You'll Love</h2>
+    <p>Fun. Simple. Cozy. Just for you.</p>
+  </section>
+
+  <section class="products" id="products">
+    <div class="product">
+      <h3>Funny English Stories Vol. 1</h3>
+      <p>A fun way to learn English through stories.</p>
+      <a href="#">Buy Now</a>
+    </div>
+    <div class="product">
+      <h3>Learn English A2 Pack</h3>
+      <p>PDF + Audio download for A2 learners.</p>
+      <a href="#">Download</a>
+    </div>
+  </section>
+
+  <section id="about" style="padding: 2rem; background: #fff3e0;">
+    <h2 style="text-align: center;">About Me</h2>
+    <p style="max-width: 600px; margin: auto; text-align: center;">
+      Hi! I'm a creator who loves making fun English stories and digital learning tools. Follow me on TikTok for daily content!
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2025 My Cozy Book Store. All rights reserved.
+  </footer>
+</body>
+</html>
+
+
